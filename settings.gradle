@@ -15,5 +15,3 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "webfunny-event-android"
-include ':webfunny-event'
-project(':webfunny-event').projectDir = new File('.')
